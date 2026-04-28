@@ -8,7 +8,17 @@
 - Macrobenchmark startup and frame timing.
 - Perfetto/System Trace capture notes.
 
-## Phase 2: Memory
+Status: implemented in `lab/startup-rendering`.
+
+## Phase 2: Baseline Profiles
+
+- Baseline Profile generation module.
+- Startup and scroll journeys.
+- Profile impact verification through Macrobenchmark.
+
+Status: implemented in `lab/baseline-profile`.
+
+## Phase 3: Memory
 
 - Activity/context leak.
 - Unbounded cache.
@@ -16,7 +26,9 @@
 - Allocation churn.
 - Heap dump and LeakCanary workflow.
 
-## Phase 3: CPU And Threading
+Status: implemented in `lab/memory`.
+
+## Phase 4: CPU And Threading
 
 - CPU hot loop.
 - Too many threads.
@@ -24,7 +36,9 @@
 - Coroutine dispatcher misuse.
 - CPU Profiler and Microbenchmark workflow.
 
-## Phase 4: Data And Network
+Status: implemented in `lab/cpu-threading`.
+
+## Phase 5: Data And Network
 
 - Slow Room query.
 - Missing index.
@@ -32,7 +46,9 @@
 - Duplicate network requests.
 - Retry storm and caching fixes.
 
-## Phase 5: Battery And Background Work
+Status: implemented as SQLite/data parsing in `lab/data-layer` and network behavior in `lab/network`. Room-specific lab remains a good future branch.
+
+## Phase 6: Battery And Background Work
 
 - Duplicate WorkManager jobs.
 - Bad constraints.
@@ -40,10 +56,23 @@
 - Polling vs event-driven work.
 - Battery Historian and `dumpsys` workflow.
 
-## Phase 6: Regression Control
+Status: implemented in `lab/battery-background`.
+
+## Phase 7: App Size
+
+- APK Analyzer workflow.
+- R8/resource shrinking.
+- Installed APK size report.
+- Dependency footprint review.
+
+Status: implemented in `lab/app-size`.
+
+## Phase 8: Regression Control And Production Monitoring
 
 - Baseline Profiles.
 - Startup budgets.
 - Jank budgets.
 - CI benchmark output.
 - Android vitals and production monitoring.
+
+Status: implemented in `lab/production-monitoring`; real metric capture waits for a device.

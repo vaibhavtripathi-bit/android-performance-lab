@@ -8,16 +8,21 @@ The app UI stays intentionally small. Most value lives in repeatable labs, bench
 
 - `main`: stable project scaffold and documentation.
 - `lab/startup-rendering`: first practical labs for startup cost and rendering/jank.
+- `lab/baseline-profile`: Baseline Profile generator for startup and scroll journeys.
+- `lab/memory`: leak, cache, allocation churn, and bitmap pressure labs.
+- `lab/cpu-threading`: CPU hot path, thread, lock, and coroutine labs.
+- `lab/data-layer`: SQLite, disk, query, and parsing labs.
+- `lab/network`: duplicate call, cache, retry, and payload parsing labs.
+- `lab/battery-background`: WorkManager, polling, and wake lock labs.
+- `lab/app-size`: APK size and dependency footprint lab.
+- `lab/production-monitoring`: JankStats aggregation, vitals mapping, and profiling trigger notes.
 
 Future branches should stay focused:
 
-- `lab/memory`
-- `lab/cpu-threading`
-- `lab/data-layer`
-- `lab/network`
-- `lab/battery-background`
-- `lab/app-size`
-- `lab/production-monitoring`
+- `lab/native-memory`
+- `lab/webview`
+- `lab/media-camera`
+- `lab/compose-deep-dive`
 
 ## Learning Loop
 
@@ -46,3 +51,7 @@ Every lab follows the same workflow:
 ```
 
 Use a physical device whenever possible for performance work. Emulator results are useful for workflow validation, but device thermals, CPU scheduling, and rendering behavior are closer to reality on real hardware.
+
+## Lab Index
+
+Start with [docs/LAB_INDEX.md](docs/LAB_INDEX.md). It lists each lab, the code entry points, and the tool workflow to run once a real device is connected.
