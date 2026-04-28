@@ -40,6 +40,9 @@
             android:name=".lab.battery.BatteryBackgroundLabActivity"
             android:exported="true" />
         <activity
+            android:name=".lab.appsize.AppSizeLabActivity"
+            android:exported="true" />
+        <activity
             android:name=".lab.startup.BadStartupActivity"
             android:exported="true" />
         <activity

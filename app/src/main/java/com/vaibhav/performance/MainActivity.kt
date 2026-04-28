@@ -19,6 +19,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
+import com.vaibhav.performance.lab.appsize.AppSizeLabActivity
 import com.vaibhav.performance.lab.battery.BatteryBackgroundLabActivity
 import com.vaibhav.performance.lab.cpu.CpuThreadingLabActivity
 import com.vaibhav.performance.lab.data.DataLayerLabActivity
@@ -93,6 +94,9 @@ fun PerformanceLabApp() {
                     }
                     LabButton("Battery/background: jobs and wakeups") {
                         context.startActivity(Intent(context, BatteryBackgroundLabActivity::class.java))
+                    }
+                    LabButton("App size: APK and dependency footprint") {
+                        context.startActivity(Intent(context, AppSizeLabActivity::class.java))
                     }
                 }
             }
