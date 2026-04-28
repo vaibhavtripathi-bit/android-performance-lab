@@ -18,6 +18,15 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".lab.rendering.RenderingLabActivity"
+            android:exported="true" />
+        <activity
+            android:name=".lab.startup.BadStartupActivity"
+            android:exported="true" />
+        <activity
+            android:name=".lab.startup.OptimizedStartupActivity"
+            android:exported="true" />
     </application>
 
 </manifest>

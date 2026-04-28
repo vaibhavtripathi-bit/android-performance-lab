@@ -21,6 +21,13 @@ android {
         debug {
             isDebuggable = true
         }
+        create("benchmark") {
+            initWith(getByName("release"))
+            matchingFallbacks += listOf("release")
+            signingConfig = signingConfigs.getByName("debug")
+            isDebuggable = false
+            isProfileable = true
+        }
         release {
             isMinifyEnabled = true
             isShrinkResources = true
@@ -58,6 +65,7 @@ dependencies {
     implementation("androidx.compose.ui:ui-tooling-preview")
     implementation("androidx.core:core-ktx:1.15.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
+    implementation("androidx.metrics:metrics-performance:1.0.0")
     implementation("androidx.tracing:tracing-ktx:1.2.0")
 
     debugImplementation("androidx.compose.ui:ui-tooling")

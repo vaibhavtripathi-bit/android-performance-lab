@@ -16,3 +16,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "AndroidPerformanceLab"
 include(":app")
+include(":macrobenchmark")
