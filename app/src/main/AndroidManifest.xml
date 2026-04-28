@@ -2,6 +2,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
 
     <application
         android:name=".PerformanceLabApplication"
@@ -34,6 +35,9 @@
             android:exported="true" />
         <activity
             android:name=".lab.network.NetworkLabActivity"
+            android:exported="true" />
+        <activity
+            android:name=".lab.battery.BatteryBackgroundLabActivity"
             android:exported="true" />
         <activity
             android:name=".lab.startup.BadStartupActivity"

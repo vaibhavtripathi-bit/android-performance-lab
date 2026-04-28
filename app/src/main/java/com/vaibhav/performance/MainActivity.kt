@@ -19,6 +19,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
+import com.vaibhav.performance.lab.battery.BatteryBackgroundLabActivity
 import com.vaibhav.performance.lab.cpu.CpuThreadingLabActivity
 import com.vaibhav.performance.lab.data.DataLayerLabActivity
 import com.vaibhav.performance.lab.memory.MemoryLabActivity
@@ -89,6 +90,9 @@ fun PerformanceLabApp() {
                     }
                     LabButton("Network: duplication, cache, retry") {
                         context.startActivity(Intent(context, NetworkLabActivity::class.java))
+                    }
+                    LabButton("Battery/background: jobs and wakeups") {
+                        context.startActivity(Intent(context, BatteryBackgroundLabActivity::class.java))
                     }
                 }
             }
