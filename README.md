@@ -34,7 +34,7 @@ Every lab follows the same workflow:
 - `:app`: the Android app and lab screens.
 - `:macrobenchmark`: startup and user-journey benchmarks. Added in lab branches.
 - `:microbenchmark`: focused Kotlin/JVM or Android hot-path benchmarks. Added when CPU/data labs need it.
-- `:baselineprofile`: Baseline Profile generation. Added when startup and navigation journeys are stable.
+- `:baselineprofile`: Baseline Profile generation for startup and core scroll journeys.
 
 ## Useful Commands
 
@@ -42,6 +42,7 @@ Every lab follows the same workflow:
 ./gradlew :app:assembleDebug
 ./gradlew :app:installDebug
 ./gradlew :macrobenchmark:connectedCheck
+./gradlew :baselineprofile:connectedCheck
 ```
 
 Use a physical device whenever possible for performance work. Emulator results are useful for workflow validation, but device thermals, CPU scheduling, and rendering behavior are closer to reality on real hardware.

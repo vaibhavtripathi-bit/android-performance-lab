@@ -66,6 +66,7 @@ dependencies {
     implementation("androidx.core:core-ktx:1.15.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
     implementation("androidx.metrics:metrics-performance:1.0.0")
+    implementation("androidx.profileinstaller:profileinstaller:1.4.1")
     implementation("androidx.tracing:tracing-ktx:1.2.0")
 
     debugImplementation("androidx.compose.ui:ui-tooling")
