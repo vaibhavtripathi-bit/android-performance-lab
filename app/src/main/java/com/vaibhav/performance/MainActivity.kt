@@ -22,6 +22,7 @@ import androidx.compose.ui.unit.dp
 import com.vaibhav.performance.lab.cpu.CpuThreadingLabActivity
 import com.vaibhav.performance.lab.data.DataLayerLabActivity
 import com.vaibhav.performance.lab.memory.MemoryLabActivity
+import com.vaibhav.performance.lab.network.NetworkLabActivity
 import com.vaibhav.performance.lab.rendering.RenderingLabActivity
 import com.vaibhav.performance.lab.rendering.RenderingMode
 import com.vaibhav.performance.lab.startup.BadStartupActivity
@@ -85,6 +86,9 @@ fun PerformanceLabApp() {
                     }
                     LabButton("Data layer: DB, disk, parsing") {
                         context.startActivity(Intent(context, DataLayerLabActivity::class.java))
+                    }
+                    LabButton("Network: duplication, cache, retry") {
+                        context.startActivity(Intent(context, NetworkLabActivity::class.java))
                     }
                 }
             }

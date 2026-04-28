@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:name=".PerformanceLabApplication"
         android:allowBackup="false"
@@ -29,6 +31,9 @@
             android:exported="true" />
         <activity
             android:name=".lab.data.DataLayerLabActivity"
+            android:exported="true" />
+        <activity
+            android:name=".lab.network.NetworkLabActivity"
             android:exported="true" />
         <activity
             android:name=".lab.startup.BadStartupActivity"

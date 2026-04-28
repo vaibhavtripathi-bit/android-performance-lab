@@ -69,6 +69,7 @@ dependencies {
     implementation("androidx.profileinstaller:profileinstaller:1.4.1")
     implementation("androidx.sqlite:sqlite-framework:2.5.0")
     implementation("androidx.tracing:tracing-ktx:1.2.0")
+    implementation("com.squareup.okhttp3:okhttp:4.12.0")
 
     debugImplementation("com.squareup.leakcanary:leakcanary-android:2.14")
     debugImplementation("androidx.compose.ui:ui-tooling")
