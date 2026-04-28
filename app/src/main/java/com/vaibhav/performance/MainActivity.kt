@@ -19,6 +19,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
+import com.vaibhav.performance.lab.memory.MemoryLabActivity
 import com.vaibhav.performance.lab.rendering.RenderingLabActivity
 import com.vaibhav.performance.lab.rendering.RenderingMode
 import com.vaibhav.performance.lab.startup.BadStartupActivity
@@ -73,6 +74,9 @@ fun PerformanceLabApp() {
                             Intent(context, RenderingLabActivity::class.java)
                                 .putExtra(RenderingLabActivity.EXTRA_MODE, RenderingMode.Optimized.name),
                         )
+                    }
+                    LabButton("Memory: leaks, cache, pressure") {
+                        context.startActivity(Intent(context, MemoryLabActivity::class.java))
                     }
                 }
             }

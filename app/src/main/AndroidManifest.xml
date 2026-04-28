@@ -22,6 +22,9 @@
             android:name=".lab.rendering.RenderingLabActivity"
             android:exported="true" />
         <activity
+            android:name=".lab.memory.MemoryLabActivity"
+            android:exported="true" />
+        <activity
             android:name=".lab.startup.BadStartupActivity"
             android:exported="true" />
         <activity

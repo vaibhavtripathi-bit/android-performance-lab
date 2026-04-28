@@ -69,6 +69,7 @@ dependencies {
     implementation("androidx.profileinstaller:profileinstaller:1.4.1")
     implementation("androidx.tracing:tracing-ktx:1.2.0")
 
+    debugImplementation("com.squareup.leakcanary:leakcanary-android:2.14")
     debugImplementation("androidx.compose.ui:ui-tooling")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
 }
