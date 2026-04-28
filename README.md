@@ -55,3 +55,5 @@ Use a physical device whenever possible for performance work. Emulator results a
 ## Lab Index
 
 Start with [docs/LAB_INDEX.md](docs/LAB_INDEX.md). It lists each lab, the code entry points, and the tool workflow to run once a real device is connected.
+
+For self-learning, use [docs/SELF_GUIDED_LEARNING.md](docs/SELF_GUIDED_LEARNING.md). It explains how to run the labs, capture evidence, interpret the tools, and write your own findings without relying on someone else to do the investigation.

@@ -8,6 +8,8 @@ This project is now a practical Android performance workbench. The real learning
 4. Compare with the optimized path.
 5. Record what changed.
 
+For the step-by-step self-learning workflow, read `docs/SELF_GUIDED_LEARNING.md` before running benchmarks or profilers.
+
 ## Branch Order
 
 The branches are stacked in this order:
@@ -92,6 +94,7 @@ adb devices
 
 ## Documentation Entry Points
 
+- `docs/SELF_GUIDED_LEARNING.md`: how to use this project by yourself.
 - `docs/TOOLS.md`: tool selection map.
 - `docs/labs/STARTUP.md`: startup workflow.
 - `docs/labs/RENDERING_JANK.md`: rendering and frame workflow.
