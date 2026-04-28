@@ -67,6 +67,7 @@ dependencies {
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
     implementation("androidx.metrics:metrics-performance:1.0.0")
     implementation("androidx.profileinstaller:profileinstaller:1.4.1")
+    implementation("androidx.sqlite:sqlite-framework:2.5.0")
     implementation("androidx.tracing:tracing-ktx:1.2.0")
 
     debugImplementation("com.squareup.leakcanary:leakcanary-android:2.14")

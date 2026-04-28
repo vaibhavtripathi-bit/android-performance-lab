@@ -20,6 +20,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.vaibhav.performance.lab.cpu.CpuThreadingLabActivity
+import com.vaibhav.performance.lab.data.DataLayerLabActivity
 import com.vaibhav.performance.lab.memory.MemoryLabActivity
 import com.vaibhav.performance.lab.rendering.RenderingLabActivity
 import com.vaibhav.performance.lab.rendering.RenderingMode
@@ -81,6 +82,9 @@ fun PerformanceLabApp() {
                     }
                     LabButton("CPU/threading: hot paths and contention") {
                         context.startActivity(Intent(context, CpuThreadingLabActivity::class.java))
+                    }
+                    LabButton("Data layer: DB, disk, parsing") {
+                        context.startActivity(Intent(context, DataLayerLabActivity::class.java))
                     }
                 }
             }
