@@ -18,3 +18,4 @@ rootProject.name = "AndroidPerformanceLab"
 include(":app")
 include(":macrobenchmark")
 include(":baselineprofile")
+include(":microbenchmark")
