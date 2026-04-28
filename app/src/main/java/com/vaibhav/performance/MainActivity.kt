@@ -25,6 +25,7 @@ import com.vaibhav.performance.lab.cpu.CpuThreadingLabActivity
 import com.vaibhav.performance.lab.data.DataLayerLabActivity
 import com.vaibhav.performance.lab.memory.MemoryLabActivity
 import com.vaibhav.performance.lab.network.NetworkLabActivity
+import com.vaibhav.performance.lab.monitoring.ProductionMonitoringLabActivity
 import com.vaibhav.performance.lab.rendering.RenderingLabActivity
 import com.vaibhav.performance.lab.rendering.RenderingMode
 import com.vaibhav.performance.lab.startup.BadStartupActivity
@@ -97,6 +98,9 @@ fun PerformanceLabApp() {
                     }
                     LabButton("App size: APK and dependency footprint") {
                         context.startActivity(Intent(context, AppSizeLabActivity::class.java))
+                    }
+                    LabButton("Production monitoring: vitals and profiling") {
+                        context.startActivity(Intent(context, ProductionMonitoringLabActivity::class.java))
                     }
                 }
             }

@@ -43,6 +43,9 @@
             android:name=".lab.appsize.AppSizeLabActivity"
             android:exported="true" />
         <activity
+            android:name=".lab.monitoring.ProductionMonitoringLabActivity"
+            android:exported="true" />
+        <activity
             android:name=".lab.startup.BadStartupActivity"
             android:exported="true" />
         <activity
