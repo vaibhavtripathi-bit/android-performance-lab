@@ -1,0 +1,14 @@
+.gradle/
+.idea/
+build/
+local.properties
+*.iml
+captures/
+*.hprof
+*.trace
+*.perfetto-trace
+benchmark-results/
+app/build/
+macrobenchmark/build/
+microbenchmark/build/
+baselineprofile/build/
